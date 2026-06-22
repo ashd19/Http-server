@@ -1,3 +1,6 @@
 *.jar
 target/
 .idea/
+.your_program.sh
+codecrafters.yml
+.codecrafters 
